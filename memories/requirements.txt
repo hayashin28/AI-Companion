@@ -1,0 +1,5 @@
+vopenai
+langchain
+chromadb
+python-dotenv
+tiktoken

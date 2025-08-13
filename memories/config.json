@@ -1,0 +1,7 @@
+{
+  "openai_api_key": "sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "openai_model": "gpt-4o",
+  "vector_store_path": "memory/chroma_index",
+  "log_folder": "logs",
+  "output_path": "context/context.md"
+}

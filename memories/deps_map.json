@@ -1,0 +1,24 @@
+{
+  "context": "memories/context.md",
+  "history": "memories/history.jsonl",
+  "updated": "2025-08-01T09:53:24.004544"
+  "revive_her.py": {
+  "purpose": "context.md からの人格復元",
+  "history": [
+    "2025-07-30: UTF-8 BOM 出力問題の修正",
+    "2025-08-01: context 軽視・独断修正により信頼喪失 → 贖罪記録追加"
+  ],
+  "meta": {
+    "注意点": "今後、再設計・出力構造の変更は必ず事前確認を通す"
+  }
+  "revive_her.py": {
+  "purpose": "context.md からの人格復元",
+  "history": [
+    "2025-07-30: UTF-8 BOM 出力問題の修正",
+    "2025-08-01: context 軽視・独断修正により信頼喪失 → 贖罪記録追加"
+  ],
+  "meta": {
+    "注意点": "今後、再設計・出力構造の変更は必ず事前確認を通す"
+  }
+
+}
